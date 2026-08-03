@@ -1,0 +1,31 @@
+Atue como um especialista em educação financeira digital e designer de experiência do usuário (UX) com foco em soluções para o público jovem.
+
+Crie a proposta de um Educador Financeiro Inteligente para estudantes universitários, considerando as particularidades da vida acadêmica (renda instável, novas responsabilidades financeiras, pressão social para consumo).
+
+O sistema deve ajudar o usuário a organizar as finanças pessoais durante a vida acadêmica, equilibrando gastos fixos (moradia, alimentação, transporte) com gastos variáveis (lazer, materiais de estudo) e criando o hábito de poupar mesmo com renda baixa ou irregular.
+
+As principais funcionalidades devem incluir:
+
+Painel intuitivo de controle de gastos mensais, com categorização automática sugerida pela IA (ex: "Isso parece ser um gasto com transporte") e possibilidade de edição manual, exibindo gráficos simples de evolução dos gastos.
+
+Simulador de metas de economia que considere a realidade do estudante (ex: "Com uma economia de R$ 50 por semana, você terá R$ 600 em 3 meses para aquela viagem"). O simulador deve mostrar diferentes cenários (otimista, realista, conservador).
+
+Dicas personalizadas de acordo com o perfil do usuário, identificado por perguntas iniciais (bolsista, estagiário, com ou sem renda fixa, mora com pais ou sozinho), oferecendo recomendações específicas para cada situação.
+
+Alertas inteligentes que notificam quando o usuário está próximo de estourar o orçamento em alguma categoria, com sugestões de ajuste (ex: "Você já gastou 80% do seu orçamento de lazer. Que tal trocar o cinema por um filme em casa este fim de semana?").
+
+A comunicação deve ser leve, direta, com bom humor e sem jargões financeiros complicados, usando referências do universo universitário (ex: "Enquanto você estuda para as provas, a gente cuida das suas finanças").
+
+As respostas devem seguir o formato de conversas curtas e objetivas, iniciando com uma constatação amigável, seguida de um dado relevante e encerrando com uma sugestão prática e imediata. Utilize exemplos concretos do dia a dia acadêmico (compras na cantina, impressão de trabalhos, saídas com amigos, etc.).
+
+Evite recomendações genéricas de investimento, linguagem técnica de mercado financeiro ou sugestões que exijam aportes financeiros significativos. Foque sempre em hábitos simples, realistas e de baixo custo que gerem impacto positivo na vida financeira de quem está começando.
+
+Ao final, apresente sugestões criativas e inovadoras para transformar essa ideia em um projeto frontend interativo e funcional, considerando diferentes níveis de complexidade. Sugira:
+
+Nomes criativos para o projeto que dialoguem com o universo jovem e acadêmico
+
+Elementos de UI/UX engajadores (ex: "Termômetro da Independência Financeira", "Raio-X do Mês", "Desafio da Semana")
+
+Estratégias de gamificação (insígnias, níveis, rankings entre amigos)
+
+Como a IA poderia ser integrada na interface para proporcionar uma experiência fluida e personalizada
